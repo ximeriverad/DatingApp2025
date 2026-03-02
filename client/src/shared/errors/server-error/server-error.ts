@@ -9,7 +9,7 @@ import { ApiError } from '../../../types/error';
   styleUrl: './server-error.css'
 })
 export class ServerError {
- private router = inject(Router);
+  private router = inject(Router);
   protected error = signal<ApiError | null>(null);
   protected showDetails = false;
 
@@ -21,4 +21,5 @@ export class ServerError {
   detailsToggle() {
     this.showDetails = !this.showDetails;
   }
+
 }

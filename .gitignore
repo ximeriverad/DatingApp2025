@@ -16,9 +16,6 @@
 
 # Mono auto generated files
 mono_crash.*
-/client/node_modules
-/client/dist
-/client/.angular
 
 # Build results
 [Dd]ebug/
@@ -55,6 +52,7 @@ Generated\ Files/
 [Tt]est[Rr]esult*/
 [Bb]uild[Ll]og.*
 *.trx
+[Cc]overage[Rr]eport*/
 
 # NUnit
 *.VisualState.xml
@@ -249,6 +247,7 @@ _pkginfo.txt
 !?*.[Cc]ache/
 
 # Others
+ClientBin/
 ~$*
 *~
 *.dbmdl
@@ -301,6 +300,7 @@ FakesAssemblies/
 
 # Node.js Tools for Visual Studio
 .ntvs_analysis.dat
+node_modules/
 
 # Visual Studio 6 build log
 *.plg
@@ -417,3 +417,6 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# SQLite database files
+*.db*
